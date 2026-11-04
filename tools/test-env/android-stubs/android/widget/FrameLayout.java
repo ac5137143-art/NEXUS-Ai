@@ -1,0 +1,2 @@
+package android.widget; import android.content.Context; import android.view.ViewGroup;
+public class FrameLayout extends ViewGroup { public FrameLayout(Context c){super(c);} public static class LayoutParams extends ViewGroup.LayoutParams { public LayoutParams(int a,int b){super(a,b);} } }

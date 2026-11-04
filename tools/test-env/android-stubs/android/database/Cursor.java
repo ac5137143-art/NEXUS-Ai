@@ -1,0 +1,1 @@
+package android.database; public interface Cursor extends java.io.Closeable { int FIELD_TYPE_NULL=0,FIELD_TYPE_INTEGER=1,FIELD_TYPE_FLOAT=2,FIELD_TYPE_STRING=3; boolean moveToNext(); boolean moveToFirst(); int getColumnCount(); String getColumnName(int i); int getType(int i); long getLong(int i); double getDouble(int i); String getString(int i); void close(); }

@@ -1,0 +1,2 @@
+package android.app; import android.content.*; import android.os.Bundle; import android.view.View;
+public class Activity extends Context { public static final int RESULT_OK=-1; protected void onCreate(Bundle b){} protected void onDestroy(){} protected void onPause(){} protected void onActivityResult(int r,int s,Intent d){} public void onBackPressed(){} public void runOnUiThread(Runnable r){} public void startActivity(Intent i){} public void startActivityForResult(Intent i,int c){} public void setContentView(View v){} }

@@ -1,0 +1,31 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace "com.nexus.livingworlds"
+    compileSdkVersion 35
+    defaultConfig {
+        applicationId "com.nexus.livingworlds"
+        minSdkVersion 26
+        targetSdkVersion 35
+        versionCode 8
+        versionName "0.7.1"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Без подписи release-APK получается «unsigned» и Android отказывается его устанавливать.
+            // Подписываем отладочным ключом (он у вас уже есть, раз debug собирается): для личного использования этого достаточно.
+            signingConfig signingConfigs.debug
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Внешних зависимостей нет намеренно: только платформенные API Android.
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+}
